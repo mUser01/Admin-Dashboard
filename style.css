@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+}
+
+div {
+    outline: solid black 2px;
+    min-height: 8rem;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: 1fr 4fr;
+}
+
+.header {
+    grid-column: 2 / -1;
+}
+
+.sidebar {
+    grid-row: 1 / -1;
+}
